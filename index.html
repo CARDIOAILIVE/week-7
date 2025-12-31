@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 7: AI in Heart Failure Management - Module 2</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary-blue: #2C5F7D;
+            --light-blue: #52B5E5;
+            --accent-red: #FF6B6B;
+            --page-bg: #F8F9FA;
+            --text-dark: #212529;
+        }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: var(--text-dark); background: var(--page-bg); }
+        .hero { background: linear-gradient(135deg, var(--light-blue) 0%, var(--primary-blue) 100%); color: white; padding: 80px 20px; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 15px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 60px 20px; }
+        .section-title { font-size: 2.5rem; color: var(--primary-blue); margin-bottom: 30px; }
+        .content-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin: 30px 0; }
+        .content-card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+        .content-card h3 { color: var(--primary-blue); margin-bottom: 15px; }
+        .topics-list { list-style: none; }
+        .topics-list li { padding: 8px 0; padding-left: 20px; position: relative; }
+        .topics-list li::before { content: '•'; position: absolute; left: 0; color: var(--light-blue); font-weight: 700; }
+        .btn { display: inline-block; padding: 12px 30px; background: var(--primary-blue); color: white; text-decoration: none; border-radius: 25px; margin: 10px 5px; }
+        footer { background: linear-gradient(135deg, var(--primary-blue), #1B5A8A); color: white; padding: 40px 20px; text-align: center; margin-top: 60px; }
+        @media (max-width: 768px) { .content-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Week 7: AI in Heart Failure Management</h1>
+        <p style="font-size: 1.2rem; margin-top: 15px;">April 14-20, 2026</p>
+    </div>
+
+    <section class="container">
+        <h2 class="section-title">Learning Objectives</h2>
+        <div class="content-grid">
+            <div class="content-card">
+                <h3>📊 Risk Prediction</h3>
+                <ul class="topics-list">
+                    <li>HF development prediction models</li>
+                    <li>Mortality risk stratification</li>
+                    <li>Hospitalization prediction</li>
+                    <li>Decompensation early warning</li>
+                    <li>Multi-variable risk scores</li>
+                </ul>
+            </div>
+            <div class="content-card">
+                <h3>📱 Remote Monitoring</h3>
+                <ul class="topics-list">
+                    <li>Implantable device data analytics</li>
+                    <li>Wearable sensor integration</li>
+                    <li>Telehealth platform AI</li>
+                    <li>Real-time alert systems</li>
+                    <li>Patient engagement tools</li>
+                </ul>
+            </div>
+            <div class="content-card">
+                <h3>💊 Treatment Optimization</h3>
+                <ul class="topics-list">
+                    <li>GDMT optimization algorithms</li>
+                    <li>Medication titration support</li>
+                    <li>Device therapy selection</li>
+                    <li>Personalized treatment plans</li>
+                    <li>Response prediction models</li>
+                </ul>
+            </div>
+            <div class="content-card">
+                <h3>🏥 Care Coordination</h3>
+                <ul class="topics-list">
+                    <li>Care pathway optimization</li>
+                    <li>Resource allocation AI</li>
+                    <li>Transition of care management</li>
+                    <li>Population health strategies</li>
+                    <li>Quality metrics automation</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 60px;">Weekly Schedule</h2>
+        <div class="content-card" style="margin-bottom: 30px;">
+            <h3>Monday: HF Risk Prediction Models</h3>
+            <p style="margin: 15px 0;">AI-based risk stratification and outcome prediction</p>
+            <ul class="topics-list">
+                <li>Seattle Heart Failure Model enhancement</li>
+                <li>MAGGIC score AI integration</li>
+                <li>Machine learning vs. traditional models</li>
+                <li>Clinical validation evidence</li>
+            </ul>
+        </div>
+
+        <div class="content-card" style="margin-bottom: 30px;">
+            <h3>Tuesday-Wednesday: Remote Monitoring & Early Detection</h3>
+            <p style="margin: 15px 0;">Continuous monitoring and decompensation prediction</p>
+            <ul class="topics-list">
+                <li>Partners: Medtronic, Abbott, Boston Scientific</li>
+                <li>CardioMEMS data analytics</li>
+                <li>Multi-sensor fusion algorithms</li>
+                <li>Implementation case studies</li>
+            </ul>
+        </div>
+
+        <div class="content-card" style="margin-bottom: 30px;">
+            <h3>Thursday: Treatment Optimization</h3>
+            <p style="margin: 15px 0;">AI-guided medication and device therapy</p>
+            <ul class="topics-list">
+                <li>GDMT adherence improvement</li>
+                <li>Precision medicine approaches</li>
+                <li>CRT response prediction</li>
+                <li>LVAD candidate selection</li>
+            </ul>
+        </div>
+
+        <div class="content-card">
+            <h3>Friday: Program Implementation & Assessment</h3>
+            <p style="margin: 15px 0;">Building AI-enhanced HF programs</p>
+            <ul class="topics-list">
+                <li>Workflow integration strategies</li>
+                <li>ROI analysis and justification</li>
+                <li>Group project work</li>
+                <li>Weekly assessment</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="week6.html" class="btn">← Week 6: Electrophysiology</a>
+            <a href="week8.html" class="btn" style="background: var(--accent-red);">Week 8: Interventional →</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Week 7 of 8 | Module 2: Clinical Applications</p>
+        <p style="margin-top: 10px;">📧 support@cardioailive.com | 📱 +1 (614) 967-8728</p>
+    </footer>
+</body>
+</html>
